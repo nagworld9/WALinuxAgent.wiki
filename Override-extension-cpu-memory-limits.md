@@ -1,6 +1,6 @@
 * If you intend to override resource limits of the extension, it's recommended to make change modification with in the `/etc/systemd/system` directory. Unit files situated in this specific directory take precedence over those in other locations.
 
-* Each extension will have unit file created with extension name if they are running with limits. The unit file will be under Systemd unit location where systems copy of unit files are generally kept. This path varies from distro to distro. Agent service also located in same place. One can check from agent service status- highlighted below for ubuntu distro.
+* Each extension will have a unit file created with the extension name if they are running with limits. The unit file will be under Systemd unit location where systems copy of unit files are generally kept. This path varies from distro to distro. Guest Agent service also located in same place. One can check from agent service status- highlighted below for ubuntu distro.
 <pre>
 $ systemctl status walinuxagent
 ● walinuxagent.service - Azure Linux Agent
