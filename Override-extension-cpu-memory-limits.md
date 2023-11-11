@@ -11,7 +11,7 @@ $ systemctl status walinuxagent
 
 * The publisher limits configured in above unit but to override that setting, you need to create a directory named after the unit file with `.d` appended on the end in the `/etc/systemd/system` path. So far a unit called  `azure-vmextensions-{{extension-name}}.slice`, you need to create a directory as `azure-vmextensions-{{extension-name}}.slice.d` Within this directory a file ending with `.conf` can be used to override or extend the attributes of the system's unit file. 
 
-* For instance, to override the CPU limit, you need to set the new limit with `CPUQuota `property like below in `.conf` file
+* For instance, to override the CPU limit, you need to set the new limit with `CPUQuota` property like below in `.conf` file
 ```
 [Slice]
 CPUQuota={percentage}
